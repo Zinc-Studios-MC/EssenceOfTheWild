@@ -28,6 +28,7 @@ public class EntityAttributesEvent {
         event.put(EOTWEntities.SHEEP.get(), SheepEntity.createAttributes().build());
         event.put(EOTWEntities.FOX.get(), Fox.createAttributes().build());
         event.put(EOTWEntities.WOLF.get(), Wolf.createAttributes().build());
+        event.put(EOTWEntities.CAT.get(), net.minecraft.world.entity.animal.Cat.createAttributes().build());
         event.put(EOTWEntities.WARTHOG.get(), WarthogEntity.createAttributes().build());
         event.put(EOTWEntities.PIG.get(), PigEntity.createAttributes().build());
         event.put(EOTWEntities.COW.get(), CowEntity.createAttributes().build());

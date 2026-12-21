@@ -36,17 +36,18 @@ import java.util.function.Supplier;
 @Mod.EventBusSubscriber(modid = EssenceOfTheWildMod.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class ReplaceVanillaMobEvent {
 
-    private static final Map<EntityType<?>, Supplier<? extends EntityType<? extends Mob>>> REPLACEMENTS = Map.of(
-            EntityType.COW, EOTWEntities.COW,
-            EntityType.MOOSHROOM, EOTWEntities.MOOSHROOM,
-            EntityType.SHEEP, EOTWEntities.SHEEP,
-            EntityType.PIG, EOTWEntities.PIG,
-            EntityType.CHICKEN, EOTWEntities.CHICKEN,
-            EntityType.RABBIT, EOTWEntities.RABBIT,
-            EntityType.FOX, EOTWEntities.FOX,
-            EntityType.WOLF, EOTWEntities.WOLF,
-            EntityType.SPIDER, EOTWEntities.SPIDER,
-            EntityType.CAVE_SPIDER, EOTWEntities.CAVE_SPIDER
+    private static final Map<EntityType<?>, Supplier<? extends EntityType<? extends Mob>>> REPLACEMENTS = Map.ofEntries(
+            Map.entry(EntityType.COW, EOTWEntities.COW),
+            Map.entry(EntityType.MOOSHROOM, EOTWEntities.MOOSHROOM),
+            Map.entry(EntityType.SHEEP, EOTWEntities.SHEEP),
+            Map.entry(EntityType.PIG, EOTWEntities.PIG),
+            Map.entry(EntityType.CHICKEN, EOTWEntities.CHICKEN),
+            Map.entry(EntityType.RABBIT, EOTWEntities.RABBIT),
+            Map.entry(EntityType.FOX, EOTWEntities.FOX),
+            Map.entry(EntityType.WOLF, EOTWEntities.WOLF),
+            Map.entry(EntityType.SPIDER, EOTWEntities.SPIDER),
+            Map.entry(EntityType.CAVE_SPIDER, EOTWEntities.CAVE_SPIDER),
+            Map.entry(EntityType.CAT, EOTWEntities.CAT)
     );
 
     @SubscribeEvent
@@ -129,6 +130,11 @@ public class ReplaceVanillaMobEvent {
             CompoundTag tag = new CompoundTag();
             vanillaFox.addAdditionalSaveData(tag);
             fox.readAdditionalSaveData(tag);
+        } else if (vanilla instanceof net.minecraft.world.entity.animal.Cat vanillaCat
+                && replacement instanceof net.minecraft.world.entity.animal.Cat cat) {
+            CompoundTag tag = new CompoundTag();
+            vanillaCat.addAdditionalSaveData(tag);
+            cat.readAdditionalSaveData(tag);
         } else if (vanilla instanceof Wolf vanillaWolf && replacement instanceof Wolf wolf) {
             CompoundTag tag = new CompoundTag();
             vanillaWolf.addAdditionalSaveData(tag);

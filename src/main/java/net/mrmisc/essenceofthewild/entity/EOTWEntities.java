@@ -3,6 +3,7 @@ package net.mrmisc.essenceofthewild.entity;
 import net.mrmisc.essenceofthewild.entity.custom.warthog.WarthogEntity;
 import net.mrmisc.essenceofthewild.entity.custom.fox.FoxEntity;
 import net.mrmisc.essenceofthewild.entity.custom.wolf.WolfEntity;
+import net.mrmisc.essenceofthewild.entity.custom.cat.CatEntity;
 import net.mrmisc.essenceofthewild.entity.custom.ferret.FerretContent;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
@@ -42,6 +43,8 @@ public class EOTWEntities {
             ()-> EntityType.Builder.of(DuckEntity::new, MobCategory.CREATURE).sized(0.7f, 0.6f).build("duck"));
     public static RegistryObject<EntityType<FoxEntity>> FOX = ENTITIES.register("fox",
             () -> EntityType.Builder.of(FoxEntity::new, MobCategory.CREATURE).sized(0.6F, 0.7F).clientTrackingRange(8).build("fox"));
+    public static RegistryObject<EntityType<CatEntity>> CAT = ENTITIES.register("cat",
+            () -> EntityType.Builder.of(CatEntity::new, MobCategory.CREATURE).sized(0.6F, 0.7F).clientTrackingRange(8).build("cat"));
     public static RegistryObject<EntityType<WolfEntity>> WOLF = ENTITIES.register("wolf",
             () -> EntityType.Builder.of(WolfEntity::new, MobCategory.CREATURE).sized(0.6F, 0.85F).clientTrackingRange(8).build("wolf"));
     public static RegistryObject<EntityType<WarthogEntity>> WARTHOG = ENTITIES.register("warthog",
