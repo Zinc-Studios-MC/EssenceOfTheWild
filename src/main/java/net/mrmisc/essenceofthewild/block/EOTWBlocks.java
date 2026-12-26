@@ -129,11 +129,11 @@ public class EOTWBlocks {
             ()-> new EOTWWoodBlock(BlockBehaviour.Properties.copy(Blocks.STRIPPED_OAK_LOG)));
     public static RegistryObject<Block> STRIPPED_MANGO_WOOD = registerBlock("stripped_mango_wood",
             ()-> new EOTWWoodBlock(BlockBehaviour.Properties.copy(Blocks.STRIPPED_OAK_WOOD)));
-    public static RegistryObject<Block> STRAWBERRY_BUSH = registerBlock("strawberry_bush",
+    public static RegistryObject<Block> STRAWBERRY_BUSH = BLOCKS.register("strawberry_bush",
             ()-> new StrawberryBushBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
-    public static RegistryObject<Block> STRAWBERRY_CROP = registerBlock("strawberry_crop",
+    public static RegistryObject<Block> STRAWBERRY_CROP = BLOCKS.register("strawberry_crop",
             ()-> new StrawberryCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT).noOcclusion()));
-    public static RegistryObject<Block> RED_ONION_CROP = registerBlock("red_onion_crop",
+    public static RegistryObject<Block> RED_ONION_CROP = BLOCKS.register("red_onion_crop",
             ()-> new RedOnionCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
 
     public static RegistryObject<Block> WHITE_ROLLED_WOOL = registerBlock("white_rolled_wool",

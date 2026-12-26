@@ -60,6 +60,7 @@
   "block.essenceofthewild.cheese_maker" : "Cheese Maker",
   "block.essenceofthewild.strawberry_bush" : "Strawberry Bush",
   "block.essenceofthewild.strawberry_crop" : "Strawberry Crop",
+  "block.essenceofthewild.red_onion_crop" : "Red Onion Crop",
   "block.essenceofthewild.nest" : "Nest",
   "block.essenceofthewild.mango" : "Mango",
   "block.essenceofthewild.mango_sapling" : "Mango Sapling",
@@ -79,7 +80,9 @@
   "block.essenceofthewild.mango_door" : "Mango Door",
   "block.essenceofthewild.mango_trapdoor" : "Mango Trapdoor",
   "block.essenceofthewild.mango_sign" : "Mango Sign",
+  "block.essenceofthewild.mango_wall_sign" : "Mango Wall Sign",
   "block.essenceofthewild.mango_hanging_sign" : "Mango Hanging Sign",
+  "block.essenceofthewild.mango_wall_hanging_sign" : "Mango Wall Hanging Sign",
 
   "block.essenceofthewild.black_rolled_wool": "Black Rolled Wool",
   "block.essenceofthewild.white_rolled_wool": "White Rolled Wool",
